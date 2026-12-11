@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track your order | SwachhataPukare Foundation</title>
+<meta name="description" content="Track an order from SwachhataPukare Foundation: order placed, packed, shipped, out for delivery and delivered.">
+<meta name="theme-color" content="#176BAE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SwachhataPukare Foundation">
+<meta property="og:title" content="Track your order | SwachhataPukare Foundation">
+<meta property="og:description" content="See where your handcrafted order is, step by step.">
+<!-- TODO: add absolute og:url + og:image once this site has a public URL -->
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="assets/favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/print.css">
+<script defer src="assets/js/config.js"></script>
+<script defer src="assets/js/data.js"></script>
+<script defer src="assets/content/cms.js"></script>
+<script defer src="assets/js/content.js"></script>
+<script defer src="assets/js/utils.js"></script>
+<script defer src="assets/js/store.js"></script>
+<script defer src="assets/js/components.js"></script>
+<script defer src="assets/js/api.js"></script>
+<script defer src="assets/js/track.js"></script>
+</head>
+<body data-page="track">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="sp-top"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <p class="eyebrow">Order status</p>
+        <h1>Track your order</h1>
+        <p class="page-hero__lead">Enter the order id from your confirmation and the mobile number used at checkout.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <form class="track-search" id="track-form" novalidate>
+        <div class="field">
+          <label class="field__label" for="track-id">Order id</label>
+          <input class="input" id="track-id" name="id" type="text" placeholder="SP-20261008-0001" autocomplete="off">
+          <span class="field__error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="track-phone">Mobile number</label>
+          <input class="input" id="track-phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile">
+          <span class="field__error" aria-live="polite"></span>
+        </div>
+        <button class="btn btn--primary" type="submit">Track order</button>
+      </form>
+
+      <div data-track-result hidden></div>
+    </div>
+  </section>
+</main>
+
+<div id="sp-bottom"></div>
+</body>
+</html>
